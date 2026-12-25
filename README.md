@@ -83,3 +83,7 @@ Nel repository serve: *Settings → Actions → General → Workflow permissions
 ## Avvertenza
 
 Punteggi e benchmark sono stime con fonte e data indicate nell'app; verificali prima di decisioni importanti.
+
+## Licenza
+
+© 2026 Antonio Muscarà (SkillllLab). Usare le app è gratis; per copiare o riusare il codice serve un permesso scritto: skilllllab@gmail.com. Le regole sono in [LICENSE](LICENSE).
